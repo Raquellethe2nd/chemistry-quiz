@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Chemistry Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>🌌Chemistry Quiz</h1>
+
+        <div id="setup">
+            <label for="questionCount">Choose number of questions:</label>
+            <select id="questionCount">
+                <option value="5">5</option>
+                <option value="10">10</option>
+                <option value="20">20</option>
+                <option value="50">50</option>
+            </select>
+            <button onclick="startQuiz()">Start Quiz</button>
+        </div>
+
+        <div id="quiz" style="display:none;">
+            <div id="progress"></div>
+            <p id="questionCategory"></p>
+            <h2 id="questionText"></h2>
+            <ul id="choices"></ul>
+            <button onclick="nextQuestion()">Next</button>
+        </div>
+
+        <div id="result" style="display:none;">
+            <h2>Your Score: <span id="scoreDisplay"></span></h2>
+            <input type="text" id="playerName" placeholder="Enter your name" />
+            <button onclick="saveScore()">Save Score</button>
+            <button onclick="showLeaderboard()">Leaderboard</button>
+            <div id="review"></div>
+        </div>
+
+        <div id="leaderboard" style="display:none;">
+            <h2>Leaderboard</h2>
+            <ul id="leaderboardList"></ul>
+            <button onclick="resetGame()">Play Again</button>
+            <button onclick="clearLeaderboard()">Clear Leaderboard</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

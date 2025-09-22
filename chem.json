@@ -1,0 +1,167 @@
+[
+    {
+        "question": "What is matter?",
+        "choices": [
+            "Anything that has mass and takes up space",
+            "Anything that produces energy",
+            "Anything that can be seen",
+            "Anything that reacts with oxygen"
+        ],
+        "answer": "Anything that has mass and takes up space",
+        "category": "Matter and Atoms"
+    },
+    {
+        "question": "Which of the following is a pure substance made of only one type of atom?",
+        "choices": [
+            "Compound",
+            "Mixture",
+            "Element",
+            "Solution"
+        ],
+        "answer": "Element",
+        "category": "Matter and Atoms"
+    },
+    {
+        "question": "What is a compound?",
+        "choices": [
+            "A mixture of gases",
+            "A pure substance made of one atom",
+            "Two or more elements chemically bonded",
+            "A solution of metals"
+        ],
+        "answer": "Two or more elements chemically bonded",
+        "category": "Matter and Atoms"
+    },
+    {
+        "question": "Which particle has a positive charge?",
+        "choices": [
+            "Electron",
+            "Neutron",
+            "Proton",
+            "Nucleus"
+        ],
+        "answer": "Proton",
+        "category": "Atomic Structure"
+    },
+    {
+        "question": "Where are electrons located in an atom?",
+        "choices": [
+            "Inside the nucleus",
+            "Orbiting the nucleus",
+            "In the proton cloud",
+            "In the neutron shell"
+        ],
+        "answer": "Orbiting the nucleus",
+        "category": "Atomic Structure"
+    },
+    {
+        "question": "What does the atomic number represent?",
+        "choices": [
+            "Number of electrons",
+            "Number of neutrons",
+            "Number of protons",
+            "Mass of the atom"
+        ],
+        "answer": "Number of protons",
+        "category": "Atomic Structure"
+    },
+    {
+        "question": "What is the mass number of an atom?",
+        "choices": [
+            "Protons + Neutrons",
+            "Electrons + Protons",
+            "Neutrons only",
+            "Atomic number"
+        ],
+        "answer": "Protons + Neutrons",
+        "category": "Atomic Structure"
+    },
+    {
+        "question": "How is the periodic table organized?",
+        "choices": [
+            "By increasing atomic number",
+            "By decreasing atomic mass",
+            "By element color",
+            "By alphabetical order"
+        ],
+        "answer": "By increasing atomic number",
+        "category": "Periodic Table"
+    },
+    {
+        "question": "What are columns in the periodic table called?",
+        "choices": [
+            "Periods",
+            "Groups",
+            "Families",
+            "Blocks"
+        ],
+        "answer": "Groups",
+        "category": "Periodic Table"
+    },
+    {
+        "question": "Which group contains the noble gases?",
+        "choices": [
+            "Group 1",
+            "Group 7",
+            "Group 18",
+            "Group 3"
+        ],
+        "answer": "Group 18",
+        "category": "Periodic Table"
+    },
+    {
+        "question": "What is matter?",
+        "choices": [
+            "Anything that has mass and takes up space",
+            "Anything that produces energy",
+            "Anything that can be seen",
+            "Anything that reacts with oxygen"
+        ],
+        "answer": "Anything that has mass and takes up space",
+        "category": "Matter and Atoms"
+    },
+    {
+        "question": "Which of the following is a pure substance made of only one type of atom?",
+        "choices": [
+            "Compound",
+            "Mixture",
+            "Element",
+            "Solution"
+        ],
+        "answer": "Element",
+        "category": "Matter and Atoms"
+    },
+    {
+        "question": "What type of bond involves the transfer of electrons?",
+        "choices": [
+            "Covalent bond",
+            "Ionic bond",
+            "Metallic bond",
+            "Hydrogen bond"
+        ],
+        "answer": "Ionic bond",
+        "category": "Chemical Bonds"
+    },
+    {
+        "question": "Which subatomic particle has no charge?",
+        "choices": [
+            "Proton",
+            "Neutron",
+            "Electron",
+            "Nucleus"
+        ],
+        "answer": "Neutron",
+        "category": "Atomic Structure"
+    },
+    {
+        "question": "What does the atomic number represent?",
+        "choices": [
+            "Number of electrons",
+            "Number of neutrons",
+            "Number of protons",
+            "Mass of the atom"
+        ],
+        "answer": "Number of protons",
+        "category": "Atomic Structure"
+    }
+]
